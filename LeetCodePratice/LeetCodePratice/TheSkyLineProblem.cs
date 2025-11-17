@@ -1,12 +1,9 @@
-﻿using System.Globalization;
-
-namespace LeetCodePratice
+﻿namespace LeetCodePratice
 {
-    public class TheSkyLineProblem
+    public class TheSkyLineProblem : IMain
     {
         public void Main()
         {
-            
         }
     }
 }
