@@ -1,4 +1,4 @@
 ﻿using LeetCodePratice;
 
-var pro = new TheSkyLineProblem();
-pro.Main();
+IMain imain = new LilyHomework();
+imain.Main();
